@@ -8,6 +8,7 @@ HOW TO RUN
 4. Run all.
 
 CREDITS
-Programming design: @jensthetree and
 
-Photography: @jensthetree
+Programming design: Jens Peterson and Caleb Kluchman
+
+Photography: Jens Peterson
